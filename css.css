@@ -1,13 +1,23 @@
-.bg_red
-{
+.bg_red {
     background-color: red;
 }
-.containe
-{
+.containe {
     display: flex;
     flex-direction: row;
+    align-items: center;
+    justify-content: space-around; /* Espaçamento entre os itens */
+    margin: 0 auto;
+    width: 100%;
+    border: 2px solid black;
 }
-.tituloo
-{
+.inte {
+    text-align: center;
+    flex-grow: 1;
+    padding: 10px;
+    background-color: #f0f0f0;
+    border: 1px solid #ccc;
+}
+.tituloo {
     font-size: 200%;
+    border: 2px solid black;
 }
