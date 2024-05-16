@@ -18,7 +18,7 @@
 
     <div class="product-list">
         <div class="product productd">
-            <img src="https://via.placeholder.com/150" alt="Produto 1">
+            <img src="imgs/docedeleite.jpg" width="205" height="200" alt="Produto 1">
             <h3>Churros de doce de leite</h3>
             <p>R$ 6,00</p>
         </div>
