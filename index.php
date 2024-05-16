@@ -11,8 +11,8 @@
 <body class="body2">
     <div class="navbar">
         <a href="index.php"><img src="imgs/ss.png"></a>
-        <a href="#" onclick="removerd()">Salgados</a>
-        <a href="#" onclick="removers()">Doces</a>
+        <a id= "sal" href="#" onclick="removerd()">Salgados</a>
+        <a id= "doc" href="#" onclick="removers()">Doces</a>
     </div>
 
     <div class="product-list">
@@ -50,27 +50,27 @@
         <div class="product products">
             <img src="https://via.placeholder.com/150" alt="Produto 4">
             <h3>Churros de pizza</h3>
-            <p>R$ 400,00</p>
+            <p>R$ 12,00</p>
         </div>
         <div class="product products">
             <img src="https://via.placeholder.com/150" alt="Produto 4">
             <h3>Churros de calabresa</h3>
-            <p>R$ 400,00</p>
+            <p>R$ 12,00</p>
         </div>
         <div class="product products">
             <img src="https://via.placeholder.com/150" alt="Produto 4">
             <h3>Churros de bacon</h3>
-            <p>R$ 400,00</p>
+            <p>R$ 12,00</p>
         </div>
         <div class="product products">
             <img src="https://via.placeholder.com/150" alt="Produto 4">
             <h3>Churros de 4 queijos</h3>
-            <p>R$ 400,00</p>
+            <p>R$ 12,00</p>
         </div>
         <div class="product products">
             <img src="https://via.placeholder.com/150" alt="Produto 4">
             <h3>Churros de frango</h3>
-            <p>R$ 400,00</p>
+            <p>R$ 12,00</p>
         </div>
     </div>
 
