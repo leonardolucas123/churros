@@ -41,7 +41,11 @@
     justify-content: space-between;
 }
 .product {
+<<<<<<< Updated upstream
     background-color: #ae1f1b;
+=======
+    background-color: orange;
+>>>>>>> Stashed changes
     margin: 10px;
     padding: 10px;
     width: calc(25% - 20px);
@@ -112,4 +116,7 @@
     display: grid;
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 20px;
+}
+.quantidade{
+    flex-direction: column;
 }

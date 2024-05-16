@@ -19,6 +19,7 @@
             <img src="https://via.placeholder.com/150" alt="Produto 1">
             <h3>Churros de doce de leite</h3>
             <p>R$ 100,00</p>
+            <input class="quantidade" type="number" id="quantity" name="quantity" min="1" value="1">
         </div>
         <div class="product">
             <img src="https://via.placeholder.com/150" alt="Produto 2">
@@ -41,17 +42,6 @@
         <h2>cart_accessibility_footer</h2>
     
         <div class="section">
-            <h3>cart_accessibility_footer_coin_row</h3>
-            <div class="coin-row">
-                <svg fill="none" viewBox="0 0 18 18" class="shopee-svg-icon icon-coin-line">
-                    <!-- SVG content here -->
-                </svg>
-                <div>Moedas Shopee</div>
-                <div>Nenhum item selecionado</div>
-            </div>
-        </div>
-    
-        <div class="section">
             <div class="select-all">
                 <label class="stardust-checkbox">
                     <input class="stardust-checkbox_input" type="checkbox" aria-checked="false" aria-disabled="false">
@@ -72,4 +62,12 @@
         </div>
     </section>
 </body>
+
+<script>
+document.getElementById('increase').addEventListener('click', function() {
+    var quantityInput = document.getElementById('quantity');
+    quantityInput.value = parseInt(quantityInput.value) + 1;
+});
+</script>
+
 </html>
