@@ -23,7 +23,7 @@
             <p>R$ 6,00</p>
         </div>
         <div class="product productd">
-            <img src="https://via.placeholder.com/150" alt="Produto 2">
+        <img src="imgs/chocolate.jpg" width="205" height="200" alt="Produto 2">
             <h3>Churros de chocolate</h3>
             <p>R$ 6,00</p>
         </div>
