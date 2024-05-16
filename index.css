@@ -1,15 +1,17 @@
-
 .containe {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
     background-color: orange;
-    display: inline-block;
+    display: inline-flex;
     flex-direction: column;
-    align-items: start;
-    justify-content: space-around;
+    align-items: center; 
+    justify-content: space-between; 
     margin: 0 auto;
     height: 100%;
     border: 2px solid black;
 }
-
 
 .container-fluid img {
     height: 100px; 
@@ -23,12 +25,14 @@
     background-color: #f0f0f0;
     border: 1px solid #ccc;
 }
+
 .tituloo {
-    font-size: 200%;
+    font-size: 100%;
     background-color: #f0f0f0;
     border: 1px solid black;
 }
-body{
+
+body {
     background-color: yellow;
     display: flex;
     flex-direction: column;
