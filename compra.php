@@ -10,8 +10,9 @@
 <body class="body2">
     <div class="navbar">
         <a href="index.php"><img src="imgs/ss.png"></a>
-        <div onclick="remover()">Salgados</a>
-        <div href="#">Doces</a>
+        <a href="#" onclick="removerd()">Salgados</a>
+        <a href="#" onclick="removers()">Doces</a>
+        <a href="compra.php">Carrinho</a>
     </div>
 
     <div class="product-list">

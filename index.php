@@ -28,7 +28,7 @@
             <p>R$ 6,00</p>
         </div>
         <div class="product productd">
-            <img src="https://via.placeholder.com/150" alt="Produto 3">
+            <img src="imgs/nutella.jpg" alt="Produto 3">
             <h3>Churros de nuttela</h3>
             <p>R$ 11,00</p>
         </div>
