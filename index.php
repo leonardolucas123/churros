@@ -13,6 +13,7 @@
         <a href="index.php"><img src="imgs/ss.png"></a>
         <a href="#" onclick="removerd()">Salgados</a>
         <a href="#" onclick="removers()">Doces</a>
+        <a href="compra.php">Carrinho</a>
     </div>
 
     <div class="product-list">

@@ -64,7 +64,7 @@
 </body>
 
 <script>
-document.getElementById('increase').addEventListener('click', function() {
+    document.getElementById('increase').addEventListener('click', function() {
     var quantityInput = document.getElementById('quantity');
     quantityInput.value = parseInt(quantityInput.value) + 1;
 });
