@@ -104,7 +104,6 @@
     color: black;
 }
 .footer {
-    position: fixed;
     left: 0;
     bottom: 0;
     width: 100%;
@@ -114,6 +113,13 @@
     grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
     gap: 20px;
 }
+.footer .section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+
 .quantidade{
     flex-direction: column;
 }

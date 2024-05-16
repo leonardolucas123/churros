@@ -44,7 +44,6 @@
     
         <div class="section">
             <div class="select-all">
-                <label class="stardust-checkbox">
                     <input class="stardust-checkbox_input" type="checkbox" aria-checked="false" aria-disabled="false">
                     Confirmo que revisei antes de finalizar o pedido.
                 </label>
