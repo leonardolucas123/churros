@@ -11,10 +11,19 @@
     margin: 0 auto;
     height: 100%;
     border: 2px solid black;
+    padding: 0.50%;
+}
+
+#mag
+{
+    margin-bottom: 15%;
+    color: red;
+    background-color: yellow;
+    font-weight: bold;
 }
 
 .container-fluid img {
-    height: 100px; 
+    height: 50px; 
     display: block; 
 }
 
@@ -33,7 +42,7 @@
 }
 
 body {
-    background-color: yellow;
+
     display: flex;
     flex-direction: column;
 }
