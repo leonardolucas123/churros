@@ -10,7 +10,7 @@
 <body class="body2">
     <div class="navbar">
         <a href="index.php"><img src="imgs/ss.png"></a>
-        <a href="#">Salgados</a>
+        <a href="#" onclick="remover()">Salgados</a>
         <a href="#">Doces</a>
     </div>
 
