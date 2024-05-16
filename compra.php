@@ -9,13 +9,9 @@
 </head>
 <body class="body2">
     <div class="navbar">
-        <a href="#tituloo" href="index.php"><img src="https://faunanews.com.br/wp-content/uploads/2022/06/image-10.png">Churros da Praça</a>
-        <div>
-            <a href="#">Categorias</a>
-            <a href="#">Ofertas</a>
-            <a href="#">Carrinho</a>
-            <a href="#">Perfil</a>
-        </div>
+        <a href="index.php"><img src="imgs/ss.png"></a>
+        <a href="#">Salgados</a>
+        <a href="#">Doces</a>
     </div>
 
     <div class="product-list">
