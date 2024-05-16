@@ -1,21 +1,28 @@
 .bg_red {
-    background-color: red;
+    background-color: rgba(255, 0, 0, 0.377);
 }
 .containe {
     display: flex;
     flex-direction: row;
     align-items: center;
-    justify-content: space-around; /* Espaçamento entre os itens */
+    justify-content: space-around;
     margin: 0 auto;
     width: 100%;
-    border: 1px solid black;
+    border: 2px solid black;
 }
+
+
+.container-fluid img {
+    height: 100px; 
+    display: block; 
+}
+
 .inte {
     text-align: center;
     flex-grow: 1;
     padding: 10px;
     background-color: #f0f0f0;
-    border: 1px solid black;
+    border: 1px solid #ccc;
 }
 .tituloo {
     font-size: 200%;
