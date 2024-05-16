@@ -9,7 +9,7 @@
 </head>
 <body class="body2">
     <div class="navbar">
-        <a href="#tituloo" href="index.html"><img src="https://faunanews.com.br/wp-content/uploads/2022/06/image-10.png">Churros da Praça</a>
+        <a href="#tituloo" href="index.php"><img src="https://faunanews.com.br/wp-content/uploads/2022/06/image-10.png">Churros da Praça</a>
         <div>
             <a href="#">Categorias</a>
             <a href="#">Ofertas</a>
