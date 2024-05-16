@@ -4,7 +4,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="compra.css">
+    <link rel="stylesheet" href="index.css">
     <title>Página de Compras</title>
 
 </head>
@@ -19,21 +19,57 @@
         <div class="product productd">
             <img src="https://via.placeholder.com/150" alt="Produto 1">
             <h3>Churros de doce de leite</h3>
-            <p>R$ 100,00</p>
+            <p>R$ 6,00</p>
         </div>
         <div class="product productd">
             <img src="https://via.placeholder.com/150" alt="Produto 2">
             <h3>Churros de chocolate</h3>
-            <p>R$ 200,00</p>
+            <p>R$ 6,00</p>
         </div>
         <div class="product productd">
             <img src="https://via.placeholder.com/150" alt="Produto 3">
             <h3>Churros de nuttela</h3>
-            <p>R$ 300,00</p>
+            <p>R$ 11,00</p>
         </div>
         <div class="product productd">
             <img src="https://via.placeholder.com/150" alt="Produto 4">
-            <h3>Produto 4</h3>
+            <h3>Churros de prestígio</h3>
+            <p>R$ 11,00</p>
+        </div>
+        <div class="product productd">
+            <img src="https://via.placeholder.com/150" alt="Produto 4">
+            <h3>Churros de chocolate com amendoim</h3>
+            <p>R$ 11,00</p>
+        </div>
+        <div class="product productd">
+            <img src="https://via.placeholder.com/150" alt="Produto 4">
+            <h3>Churros de prestígio</h3>
+            <p>R$ 11,00</p>
+        </div>
+
+        <div class="product products">
+            <img src="https://via.placeholder.com/150" alt="Produto 4">
+            <h3>Churros de pizza</h3>
+            <p>R$ 400,00</p>
+        </div>
+        <div class="product products">
+            <img src="https://via.placeholder.com/150" alt="Produto 4">
+            <h3>Churros de calabresa</h3>
+            <p>R$ 400,00</p>
+        </div>
+        <div class="product products">
+            <img src="https://via.placeholder.com/150" alt="Produto 4">
+            <h3>Churros de bacon</h3>
+            <p>R$ 400,00</p>
+        </div>
+        <div class="product products">
+            <img src="https://via.placeholder.com/150" alt="Produto 4">
+            <h3>Churros de 4 queijos</h3>
+            <p>R$ 400,00</p>
+        </div>
+        <div class="product products">
+            <img src="https://via.placeholder.com/150" alt="Produto 4">
+            <h3>Churros de frango</h3>
             <p>R$ 400,00</p>
         </div>
     </div>
