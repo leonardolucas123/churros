@@ -10,8 +10,9 @@
 <body class="body2">
     <div class="navbar">
         <a href="index.php"><img src="imgs/ss.png"></a>
-        <div onclick="remover()">Salgados</a>
-        <div href="#">Doces</a>
+        <a href="#" onclick="removerd()">Salgados</a>
+        <a href="#" onclick="removers()">Doces</a>
+        <a href="compra.php">Carrinho</a>
     </div>
 
     <div class="product-list">
@@ -43,7 +44,6 @@
     
         <div class="section">
             <div class="select-all">
-                <label class="stardust-checkbox">
                     <input class="stardust-checkbox_input" type="checkbox" aria-checked="false" aria-disabled="false">
                     Confirmo que revisei antes de finalizar o pedido.
                 </label>
@@ -64,7 +64,7 @@
 </body>
 
 <script>
-document.getElementById('increase').addEventListener('click', function() {
+    document.getElementById('increase').addEventListener('click', function() {
     var quantityInput = document.getElementById('quantity');
     quantityInput.value = parseInt(quantityInput.value) + 1;
 });
