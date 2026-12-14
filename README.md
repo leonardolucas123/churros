@@ -28,3 +28,8 @@ Site de venda de churros desenvolvido em dupla, com páginas de compra, gerencia
 - Fluxo de compra e gerenciamento de pedidos em PHP
 - Integração com meio de pagamento (Mercado Pago)
 - Trabalho em dupla com Git/GitHub
+
+## Visual / prévia
+
+Páginas com CSS próprio e layout em cards de produtos (compra e gerenciamento de pedidos). Para ver o site, rode localmente com PHP/MySQL e acesse `index.php`.
+
